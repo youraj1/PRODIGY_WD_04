@@ -4,215 +4,755 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>YoughRaj Web Developer Portfolio</title>
+    <meta name="description" content="Yough Raj — B-Tech Computer Science & Engineering student and aspiring Full Stack Developer portfolio.">
+    <title>Yough Raj | Software Engineer Portfolio</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <header>
-        <nav>
-            <div class="left">Yough Raj Portfolio </div>
-            <div class="right">
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#internship">Internship</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                    <li><a href="#contact">Contact Me</a></li>
-                </ul>
+    <!-- Ambient Animated Background -->
+    <div class="bg-scene" aria-hidden="true">
+        <div class="bg-grid"></div>
+        <div class="aurora orb-1"></div>
+        <div class="aurora orb-2"></div>
+        <div class="aurora orb-3"></div>
+        <canvas id="bg-canvas"></canvas>
+    </div>
 
-            </div>
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header" id="site-header">
+        <nav aria-label="Primary navigation" class="navbar">
+            <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="nav-menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact" class="nav-cta">Contact</a></li>
+            </ul>
         </nav>
-
     </header>
+
     <main>
-        <section class="firstsection" id="home">
-            <div class="leftsection">
-                Hi,My Name is <span class="purple">YoughRaj</span>
-                <div>
-                    and i am Passionate
-                </div>
-                <span id="element"></span>
-            </div>
-            <div class="rightsection">
-                <img src="images/web-developer.webp" width="250" alt="Home Illustration">
-            </div>
-        </section>
-        <section class="secondsection" id="skills">
-            <span class="text-gray">What I have done so far</span>
-            <h1>Skills</h1>
-            <div class="skills-container">
-                <div class="skill-item">
-                    <img src="images/html5-real.png" alt="HTML5" class="skill-icon">
-                    <h3>HTML5</h3>
-                    <p>Semantic markup and modern web standards</p>
-                </div>
-                <div class="skill-item">
-                    <img src="images/css3-real.png" alt="CSS3" class="skill-icon">
-                    <h3>CSS3</h3>
-                    <p>Styling, layouts, and responsive design</p>
-                </div>
-                <div class="skill-item">
-                    <img src="images/javascript-real.png" alt="JavaScript" class="skill-icon">
-                    <h3>JavaScript</h3>
-                    <p>Dynamic web applications and interactivity</p>
-                </div>
-                <div class="skill-item">
-                    <span class="skill-icon" style="font-size:60px;">🐙</span>
-                    <h3>Git</h3>
-                    <p>Version control and collaboration</p>
-                </div>
-                <div class="skill-item">
-                    <span class="skill-icon" style="font-size:60px;">💻</span>
-                    <h3>GitHub</h3>
-                    <p>Code hosting and project management</p>
-                </div>
-                <div class="skill-item">
-                    <span class="skill-icon" style="font-size:60px;">🐧</span>
-                    <h3>Linux (Basic)</h3>
-                    <p>Command line and basic system operations</p>
-                </div>
-                <div class="skill-item">
-                    <span class="skill-icon" style="font-size:60px;">🎨</span>
-                    <h3>Graphic Design</h3>
-                    <p>Designing graphics and visual content</p>
-                </div>
-                <div class="skill-item">
-                    <span class="skill-icon" style="font-size:60px;">C</span>
-                    <h3>C (Programming Language)</h3>
-                    <p>Procedural programming and problem solving</p>
-                </div>
-                <div class="skill-item">
-                    <span class="skill-icon" style="font-size:60px;">C++</span>
-                    <h3>C++</h3>
-                    <p>Object-oriented and high-performance programming</p>
-                </div>
-                <div class="skill-item">
-                    <span class="skill-icon" style="font-size:60px;">🗄️</span>
-                    <h3>MySQL</h3>
-                    <p>Database management and SQL queries</p>
-                </div>
-                <div class="skill-item">
-                    <span class="skill-icon" style="font-size:60px;">🤖</span>
-                    <h3>Generative AI Tools</h3>
-                    <p>AI-powered content and productivity tools</p>
-                </div>
-                <div class="skill-item">
-                    <span class="skill-icon" style="font-size:60px;">🧠</span>
-                    <h3>Problem Solving</h3>
-                    <p>Logical thinking and algorithmic skills</p>
-                </div>
-            </div>
-        </section>
-        <section class="thirdsection" id="projects">
-            <span class="text-gray">My Recent Work</span>
-            <h1>Projects</h1>
-            <div class="projects-container">
-                <div class="project-item">
-                    <div class="project-content">
-                        <h3>CALCULATOR</h3>
-                        <p>A fully responsive CALCULATOR form built using HTML, CSS, and
-                            JavaScript. It performs basic arithmetic operations such as addition,
-                            subtraction, multiplication, and division.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JS</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link">Live Demo</a>
-                            <a href="#" class="project-link">GitHub</a>
-                        </div>
-                    </div>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <div class="hero-badge hero-enter" style="--enter-delay: 0.05s;">
+                    <span class="hero-badge-line" aria-hidden="true"></span>
+                    <span class="hero-badge-text">B-Tech &ndash; Computer Science &amp; Engineering</span>
                 </div>
 
-                <div class="project-item">
-                    <div class="project-content">
-                        <h3>PDF EXPERTS</h3>
-                        <p>Your all-in-one solution for PDF management. Transform, edit, and manage your documents with
-                            ease. [ Fast Processing, Secure, Easy to Use ]</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">JavaScript</span>
-                            <span class="tech-tag">HTML</span>
+                <h1 class="hero-title hero-enter" style="--enter-delay: 0.14s;">
+                    Hi, I&rsquo;m <span class="gradient-text">Yough Raj</span>
+                </h1>
+
+                <p class="hero-role hero-enter" style="--enter-delay: 0.24s;">
+                    Aspiring <span id="element" class="role-typed">Full Stack Developer</span><span class="cursor" aria-hidden="true"></span>
+                </p>
+
+                <p class="hero-objective hero-enter" style="--enter-delay: 0.34s;">
+                    Motivated with a keen interest in Full Stack Development. Actively learning modern web
+                    technologies and eager to gain hands-on experience through an entry-level role or internship.
+                    Looking to contribute to real-world projects and enhance my development skills.
+                </p>
+
+                <div class="hero-actions hero-enter" style="--enter-delay: 0.44s;">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>Explore Projects</span>
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 12h14"></path>
+                            <path d="m12 5 7 7-7 7"></path>
+                        </svg>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+
+                <div class="hero-socials hero-enter" style="--enter-delay: 0.54s;">
+                    <a href="https://github.com/youraj1" target="_blank" rel="noopener noreferrer" class="social-pill">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.27-.01-1-.02-1.96-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/>
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/yough-raj-95946b333" target="_blank" rel="noopener noreferrer" class="social-pill">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM2.5 9.75h4.96V21.5H2.5V9.75zm7.83 0h4.75v1.61h.07c.66-1.25 2.28-2.57 4.7-2.57 5.02 0 5.95 3.3 5.95 7.6v5.11h-4.96v-4.53c0-1.08-.02-2.47-1.5-2.47-1.51 0-1.74 1.18-1.74 2.39v4.61H10.33V9.75z" transform="scale(.92) translate(1,1)"/>
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="mailto:youghraj420@gmail.com" class="social-pill">
+                        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                            <path d="m22 7-10 5L2 7"></path>
+                        </svg>
+                        <span>Email</span>
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual hero-enter" style="--enter-delay: 0.28s;">
+                <div class="hero-stage tilt-card" data-tilt-max="9">
+                    <div class="orbit-ring ring-outer" aria-hidden="true"></div>
+                    <div class="orbit-ring ring-inner" aria-hidden="true"></div>
+                    <div class="hero-avatar-glow" aria-hidden="true"></div>
+                    <div class="hero-avatar-frame">
+                        <img src="images/yuvi.png" width="380" alt="Yough Raj — Full Stack Developer" class="hero-img">
+                    </div>
+
+                    <div class="floating-chip chip-react" aria-hidden="true">
+                        <img src="images/react.svg" alt="" class="chip-icon">
+                        <span>React 19</span>
+                    </div>
+                    <div class="floating-chip chip-node" aria-hidden="true">
+                        <img src="images/nodejs.svg" alt="" class="chip-icon">
+                        <span>Node.js</span>
+                    </div>
+                    <div class="floating-chip chip-ai" aria-hidden="true">
+                        <svg class="chip-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 3l1.9 5.8L20 10.7l-5.8 1.9L12 18.4l-1.9-5.8L4.3 10.7l5.8-1.9z"></path>
+                        </svg>
+                        <span>Gen AI</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATS STRIP (100% PDF-Verified Figures) -->
+        <section class="stats-section" aria-label="Key highlights">
+            <div class="stats-grid">
+                <div class="stat-card spotlight reveal" style="--delay: 0s;">
+                    <span class="stat-number" data-target="9.05" data-decimals="2">9.05</span>
+                    <span class="stat-label">B-Tech SGPA</span>
+                </div>
+                <div class="stat-card spotlight reveal" style="--delay: 0.08s;">
+                    <span class="stat-number" data-target="4" data-decimals="0">4</span>
+                    <span class="stat-label">Certifications</span>
+                </div>
+                <div class="stat-card spotlight reveal" style="--delay: 0.16s;">
+                    <span class="stat-number" data-target="3" data-decimals="0">3</span>
+                    <span class="stat-label">Internship Apps</span>
+                </div>
+                <div class="stat-card spotlight reveal" style="--delay: 0.24s;">
+                    <span class="stat-number" data-target="2" data-decimals="0">2</span>
+                    <span class="stat-label">Featured Projects</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCROLLING TECH MARQUEE -->
+        <div class="marquee-band" aria-hidden="true">
+            <div class="marquee-track">
+                <span class="marquee-item">React.js 19</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Next.js</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Node.js</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Express.js</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Tailwind CSS</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">JavaScript</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Python</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">C / C++</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">MongoDB</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">MySQL</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Vertex AI</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">RAG &amp; Gen AI</span>
+                <span class="marquee-sep">&bull;</span>
+                <!-- Duplicate group for seamless loop -->
+                <span class="marquee-item">React.js 19</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Next.js</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Node.js</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Express.js</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Tailwind CSS</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">JavaScript</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Python</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">C / C++</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">MongoDB</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">MySQL</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">Vertex AI</span>
+                <span class="marquee-sep">&bull;</span>
+                <span class="marquee-item">RAG &amp; Gen AI</span>
+                <span class="marquee-sep">&bull;</span>
+            </div>
+        </div>
+
+        <!-- SKILLS SECTION -->
+        <section class="section" id="skills">
+            <div class="section-header reveal">
+                <span class="section-kicker">What I work with</span>
+                <h2 class="section-title">Technical <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle">Full stack web technologies, core computer science foundations, and AI tools.</p>
+            </div>
+
+            <div class="skills-hub reveal" id="skills-hub">
+                <!-- Ambient inner atmosphere (dot grid + breathing blooms) -->
+                <div class="skills-hub-bg" aria-hidden="true">
+                    <div class="hub-dot-grid"></div>
+                    <div class="hub-glow hub-glow-violet"></div>
+                    <div class="hub-glow hub-glow-cyan"></div>
+                    <div class="hub-glow hub-glow-emerald"></div>
+                </div>
+
+                <!-- Featured Core Stack Ribbon -->
+                <div class="hub-core-strip">
+                    <span class="hub-core-label">Core Stack</span>
+                    <div class="hub-core-list">
+                        <button type="button" class="core-pill" data-skill="html5" style="--brand: #e34f26; --brand-rgb: 227, 79, 38; --i: 0;" aria-label="Highlight HTML5 in skills matrix">
+                            <span class="core-icon-wrap">
+                                <img src="images/html5.svg" alt="HTML5" class="core-icon">
+                            </span>
+                            <span class="core-name">HTML5</span>
+                        </button>
+                        <button type="button" class="core-pill" data-skill="css3" style="--brand: #2563eb; --brand-rgb: 37, 99, 235; --i: 1;" aria-label="Highlight CSS3 in skills matrix">
+                            <span class="core-icon-wrap">
+                                <img src="images/css3.svg" alt="CSS3" class="core-icon">
+                            </span>
+                            <span class="core-name">CSS3</span>
+                        </button>
+                        <button type="button" class="core-pill" data-skill="javascript" style="--brand: #d97706; --brand-rgb: 217, 119, 6; --i: 2;" aria-label="Highlight JavaScript in skills matrix">
+                            <span class="core-icon-wrap">
+                                <img src="images/javascript.svg" alt="JavaScript" class="core-icon">
+                            </span>
+                            <span class="core-name">JavaScript</span>
+                        </button>
+                        <button type="button" class="core-pill core-pill-react" data-skill="react" style="--brand: #0891b2; --brand-rgb: 8, 145, 178; --i: 3;" aria-label="Highlight React.js in skills matrix">
+                            <span class="core-icon-wrap">
+                                <img src="images/react.svg" alt="React.js" class="core-icon">
+                            </span>
+                            <span class="core-name">React.js</span>
+                        </button>
+                        <button type="button" class="core-pill" data-skill="nodejs" style="--brand: #16a34a; --brand-rgb: 22, 163, 74; --i: 4;" aria-label="Highlight Node.js in skills matrix">
+                            <span class="core-icon-wrap">
+                                <img src="images/nodejs.svg" alt="Node.js" class="core-icon">
+                            </span>
+                            <span class="core-name">Node.js</span>
+                        </button>
+                    </div>
+                    <span class="hub-beam" aria-hidden="true"></span>
+                </div>
+
+                <!-- Proportional 12-Column Architectural Skill Matrix -->
+                <div class="hub-matrix">
+                    <!-- Row 1: Web (5) + Languages (4) + Databases (3) = 12 -->
+                    <article class="hub-group span-5" data-group="web-db" data-accent="cyan">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                            </span>
+                            <h3>Web Technologies</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip" data-skill="html5"><span class="chip-dot" aria-hidden="true"></span>HTML5</span>
+                            <span class="hub-chip" data-skill="css3"><span class="chip-dot" aria-hidden="true"></span>CSS3</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Tailwind CSS</span>
+                            <span class="hub-chip" data-skill="react"><span class="chip-dot" aria-hidden="true"></span>React.js</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Next.js</span>
+                            <span class="hub-chip" data-skill="nodejs"><span class="chip-dot" aria-hidden="true"></span>Node.js</span>
+                        </div>
+                    </article>
+
+                    <article class="hub-group span-4" data-group="languages" data-accent="violet">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+                            </span>
+                            <h3>Programming Languages</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>C</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>C++</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Python</span>
+                            <span class="hub-chip" data-skill="javascript"><span class="chip-dot" aria-hidden="true"></span>JavaScript</span>
+                        </div>
+                    </article>
+
+                    <article class="hub-group span-3" data-group="web-db" data-accent="emerald">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path></svg>
+                            </span>
+                            <h3>Databases</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>MySQL</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>MongoDB</span>
+                        </div>
+                    </article>
+
+                    <!-- Row 2: Core CS (5) + Other (4) + Tools (3) = 12 -->
+                    <article class="hub-group span-5" data-group="cs" data-accent="indigo">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path></svg>
+                            </span>
+                            <h3>Core Computer Science</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Data Structures &amp; Algorithms</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Object-Oriented Programming</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>DBMS</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Operating Systems</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Computer Networks</span>
+                        </div>
+                    </article>
+
+                    <article class="hub-group span-4" data-group="tools-ai" data-accent="violet">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10.7l-5.8 1.9L12 18.4l-1.9-5.8L4.3 10.7l5.8-1.9z"></path></svg>
+                            </span>
+                            <h3>Other</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Graphic Design</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Generative AI Tools</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Problem Solving</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Logical Thinking</span>
+                        </div>
+                    </article>
+
+                    <article class="hub-group span-3" data-group="tools-ai" data-accent="cyan">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+                            </span>
+                            <h3>Tools &amp; Platforms</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Git</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>GitHub</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>VS Code</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Integrated Bottom Band: Soft Skills & Interests -->
+                <div class="hub-footer">
+                    <article class="hub-group hub-group-sub" data-group="mindset" data-accent="cyan">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                            </span>
+                            <h3>Soft Skills</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Problem Solving</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Teamwork</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Time Management</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Communication</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Quick Learning</span>
+                        </div>
+                    </article>
+
+                    <article class="hub-group hub-group-sub" data-group="mindset" data-accent="emerald">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+                            </span>
+                            <h3>Interests</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Software Development</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Cyber Security &amp; Ethical Hacking</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Generative AI</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Technology &amp; Innovation</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- PROJECTS SECTION -->
+        <section class="section" id="projects">
+            <div class="section-header reveal">
+                <span class="section-kicker">My Recent Work</span>
+                <h2 class="section-title">Featured <span class="gradient-text">Projects</span></h2>
+                <p class="section-subtitle">Full-stack AI experiments and practical browser utilities built from scratch.</p>
+            </div>
+
+            <div class="featured-projects-list">
+                <!-- Featured Project 1 (Text Left, Preview Right) -->
+                <article class="featured-project reveal" style="--delay: 0s;">
+                    <div class="featured-project-content">
+                        <span class="featured-overline">Featured Project</span>
+                        <h3 class="featured-title">OVERTHINK &ndash; AI Overthinking Simulator</h3>
+                        <div class="featured-desc-card glass-card spotlight">
+                            <p>
+                                A full-stack AI-powered web application that uses Large Language Models to simultaneously
+                                generate two contrasting cognitive responses &mdash; <strong>Overthinking Mind</strong>
+                                (catastrophizing) and <strong>Rational Mind</strong> (rational clarity) &mdash; for any
+                                real-life situation, demonstrating how AI can support mental health awareness and
+                                cognitive behavioral education.
+                            </p>
+                        </div>
+                        <ul class="featured-tech-list">
+                            <li>React.js 19</li>
+                            <li>Node.js</li>
+                            <li>Express.js</li>
+                            <li>AI API</li>
+                            <li>Web Speech API</li>
+                        </ul>
+                        <div class="featured-links">
+                            <a href="https://github.com/youraj1/Overthink" target="_blank" rel="noopener noreferrer" class="featured-icon-link" aria-label="OVERTHINK GitHub Repository" title="View GitHub Repository">
+                                <svg class="icon-svg" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56 0-.27-.01-1-.02-1.96-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13 0 1.54-.01 2.78-.01 3.16 0 .31.21.67.8.56A11.52 11.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                            </a>
+                            <a href="https://overthinkr-inky.vercel.app/" target="_blank" rel="noopener noreferrer" class="featured-text-link" aria-label="Overthinkr: Avoids Unnecessary Assumptions live link">
+                                <span>Live Link</span>
+                                <svg class="icon-svg arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <a href="https://overthinkr-inky.vercel.app/" target="_blank" rel="noopener noreferrer" class="featured-preview featured-preview-media preview-overthink tilt-card" data-tilt-max="4" aria-label="Live preview of Overthinkr: Avoids Unnecessary Assumptions">
+                        <img src="images/overthinkr-preview.jpg" alt="Overthinkr – Stop Overthinking, Start Thinking Clearly web app preview" class="featured-preview-img" loading="lazy">
+                    </a>
+                </article>
+
+                <!-- Featured Project 2 (Preview Left, Text Right) -->
+                <article class="featured-project featured-project-reverse reveal" style="--delay: 0.12s;">
+                    <div class="featured-project-content">
+                        <span class="featured-overline">Featured Project</span>
+                        <h3 class="featured-title">DOCIFY &ndash; Online PDF Toolkit</h3>
+                        <div class="featured-desc-card glass-card spotlight">
+                            <p>
+                                A practical browser-based PDF utility suite built for users who want to manage and
+                                transform documents effortlessly &mdash; featuring <strong>Merge, Split, and Compress PDFs</strong>,
+                                converting PDFs to <strong>Word, PowerPoint, and Excel</strong>, and turning Word files
+                                into PDFs.
+                            </p>
+                        </div>
+                        <ul class="featured-tech-list">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                        </ul>
+                        <div class="featured-links">
+                            <a href="https://docify-xi.vercel.app/" target="_blank" rel="noopener noreferrer" class="featured-icon-link" aria-label="Open DOCIFY live site" title="Open Live View">
+                                <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20"></path><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+                            </a>
+                            <a href="https://docify-xi.vercel.app/" target="_blank" rel="noopener noreferrer" class="featured-text-link" aria-label="DOCIFY live view">
+                                <span>Live View</span>
+                                <svg class="icon-svg arrow-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"></path><path d="M7 7h10v10"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <a href="https://docify-xi.vercel.app/" target="_blank" rel="noopener noreferrer" class="featured-preview featured-preview-media preview-docify tilt-card" data-tilt-max="4" aria-label="Live preview of DOCIFY Online PDF Toolkit">
+                        <img src="images/docify-preview.jpg" alt="Docify – Your All-in-One PDF Solution web app preview" class="featured-preview-img" loading="lazy">
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <!-- EXPERIENCE & INDUSTRIAL VISIT TIMELINE -->
+        <section class="section" id="experience">
+            <div class="section-header reveal">
+                <span class="section-kicker">My Professional Exposure</span>
+                <h2 class="section-title">Experience &amp; <span class="gradient-text">Industrial Visit</span></h2>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item reveal" style="--delay: 0s;">
+                    <div class="timeline-marker" aria-hidden="true"></div>
+                    <article class="glass-card experience-item spotlight">
+                        <div class="experience-header">
+                            <div>
+                                <span class="item-type">Internship</span>
+                                <h3>Web Development Intern</h3>
+                                <p class="experience-company">Prodigy InfoTech</p>
+                            </div>
+                            <span class="experience-duration">Jun 2025 &ndash; Jul 2025</span>
+                        </div>
+                        <ul class="card-bullets">
+                            <li>Successfully developed and deployed 3 web application tasks &mdash; including a Tic-Tac-Toe App, Stopwatch Web Application, and a Personal Portfolio &mdash; within a strict 4-week sprint.</li>
+                            <li>Crafted clean, semantic HTML5 and modern CSS3 to ensure all assigned web layouts were 100% responsive across mobile, tablet, and desktop screens.</li>
+                        </ul>
+                        <div class="experience-tech">
+                            <span class="tech-tag">HTML5</span>
                             <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">Responsive Design</span>
                         </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link">Live Demo</a>
-                            <a href="#" class="project-link">GitHub</a>
-                        </div>
-                    </div>
+                    </article>
                 </div>
 
-                <div class="project-item">
-                    <div class="project-content">
-                        <h3>Network Packet Analyzer</h3>
-                        <p>A Network Packet Analyzer, also known as a packet sniffer or protocol analyzer, is a tool
-                            used to capture, inspect, and analyze data packets traveling across a network.</p>
-                        <div class="project-tech">
-                            <span class="tech-tag">Python</span>
-
+                <div class="timeline-item reveal" style="--delay: 0.12s;">
+                    <div class="timeline-marker marker-cyan" aria-hidden="true"></div>
+                    <article class="glass-card experience-item spotlight">
+                        <div class="experience-header">
+                            <div>
+                                <span class="item-type type-cyan">Industrial Visit</span>
+                                <h3>Industrial Visit &ndash; Meander Software Private Limited</h3>
+                                <p class="experience-company">Sector-118, Mohali, Punjab</p>
+                            </div>
+                            <span class="experience-duration">2026</span>
                         </div>
-                        <div class="project-links">
-                            <a href="#" class="project-link">Live Demo</a>
-                            <a href="#" class="project-link">GitHub</a>
+                        <ul class="card-bullets">
+                            <li>Gained practical exposure to software development and IT industry operations.</li>
+                            <li>Learned about software development workflows, networking, databases, and workplace practices.</li>
+                            <li>Interacted with industry professionals and gained insights into current technology trends.</li>
+                        </ul>
+                        <div class="experience-tech">
+                            <span class="tech-tag tag-cyan">Development Workflows</span>
+                            <span class="tech-tag tag-cyan">Networking</span>
+                            <span class="tech-tag tag-cyan">Databases</span>
                         </div>
-                    </div>
+                    </article>
                 </div>
             </div>
         </section>
-        <section class="fivesection" id="internship">
-            <span class="text-gray">My Professional Experience</span>
-            <h1>Internships</h1>
-            <div class="internship-container">
-                <div class="internship-item">
-                    <div class="internship-content">
-                        <h3>Web Development Intern</h3>
-                        <p class="internship-company">Prodigy InfoTech.</p>
-                        <p class="internship-duration">June 2024 - July 2024</p>
-                        <p class="internship-description">Worked on frontend development using HTML, CSS, and
-                            JavaScript. Collaborated with the development team to create responsive web applications and
-                            improve user experience.</p>
-                        <div class="internship-tech">
-                            <span class="tech-tag">HTML</span>
-                            <span class="tech-tag">CSS</span>
-                            <span class="tech-tag">JavaScript</span>
+
+        <!-- EDUCATION SECTION -->
+        <section class="section" id="education">
+            <div class="section-header reveal">
+                <span class="section-kicker">Academic Background</span>
+                <h2 class="section-title"><span class="gradient-text">Education</span></h2>
+            </div>
+
+            <div class="education-container">
+                <article class="glass-card education-item spotlight reveal">
+                    <div class="education-top">
+                        <div class="card-icon-wrap icon-lg" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"></path><path d="M6 12v5c3 3 9 3 12 0v-5"></path></svg>
+                        </div>
+                        <div class="education-info">
+                            <div class="experience-header">
+                                <div>
+                                    <h3>Bachelor of Technology (B-Tech) &ndash; Computer Science &amp; Engineering</h3>
+                                    <p class="experience-company">IK Gujral Punjab Technical University, Jalandhar</p>
+                                </div>
+                                <span class="experience-duration">2023 &ndash; 2027</span>
+                            </div>
+                            <div class="education-score">
+                                <span class="score-badge">9.05 SGPA</span>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CERTIFICATIONS & ACHIEVEMENTS -->
+        <section class="section" id="certifications">
+            <div class="section-header reveal">
+                <span class="section-kicker">Credentials &amp; Participation</span>
+                <h2 class="section-title">Certifications &amp; <span class="gradient-text">Achievements</span></h2>
+            </div>
+
+            <div class="skills-hub certs-hub reveal" id="certs-hub">
+                <!-- Ambient inner atmosphere (dot grid + breathing blooms) -->
+                <div class="skills-hub-bg" aria-hidden="true">
+                    <div class="hub-dot-grid"></div>
+                    <div class="hub-glow hub-glow-violet"></div>
+                    <div class="hub-glow hub-glow-cyan"></div>
+                    <div class="hub-glow hub-glow-emerald"></div>
+                </div>
+
+                <!-- Adaptive 2x2 Certifications Grid -->
+                <div class="hub-certs-grid">
+                    <article class="hub-group cert-hub-item" data-accent="violet">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 10.7l-5.8 1.9L12 18.4l-1.9-5.8L4.3 10.7l5.8-1.9z"></path></svg>
+                            </span>
+                            <h3>Industrial Exposure in AI/ML</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Meander</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>2026</span>
+                        </div>
+                    </article>
+
+                    <article class="hub-group cert-hub-item" data-accent="cyan">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+                            </span>
+                            <h3>Prompt Design in Vertex AI</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Google</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>2026</span>
+                        </div>
+                    </article>
+
+                    <article class="hub-group cert-hub-item" data-accent="indigo">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                            </span>
+                            <h3>Ethical Considerations for Generative AI</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>IBM</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>2025</span>
+                        </div>
+                    </article>
+
+                    <article class="hub-group cert-hub-item" data-accent="emerald">
+                        <div class="hub-group-head">
+                            <span class="hub-cat-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline><polyline points="2 12 12 17 22 12"></polyline></svg>
+                            </span>
+                            <h3>Introduction to Retrieval Augmented Generation</h3>
+                        </div>
+                        <div class="hub-chips">
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>IBM</span>
+                            <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>2025</span>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Integrated Achievement Chamber with Traveling Beam -->
+                <article class="hub-group hub-group-sub cert-achievement-sub" data-accent="cyan">
+                    <span class="hub-beam hub-beam-top" aria-hidden="true"></span>
+                    <div class="hub-group-head">
+                        <span class="hub-cat-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg>
+                        </span>
+                        <h3>Hackathon Participant &ndash; Code-A-Thon (CAT)</h3>
+                    </div>
+                    <p class="cert-hub-note">Received a Certificate of Participation.</p>
+                    <div class="hub-chips">
+                        <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Hackathons &amp; Achievements</span>
+                        <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>Aryans Group of Colleges</span>
+                        <span class="hub-chip"><span class="chip-dot" aria-hidden="true"></span>2025</span>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONTACT SECTION -->
+        <section class="section contact-section" id="contact">
+            <div class="section-header reveal">
+                <span class="section-kicker">Get in touch</span>
+                <h2 class="section-title">Let&rsquo;s <span class="gradient-text">Connect</span></h2>
+                <p class="section-subtitle">Open to full-stack development internships, entry-level roles, and collaborations.</p>
+            </div>
+
+            <div class="contact-layout">
+                <div class="glass-card contact-details spotlight reveal" style="--delay: 0s;">
+                    <div class="contact-row">
+                        <div class="contact-meta">
+                            <span class="contact-label">Name</span>
+                            <span class="contact-value">Yough Raj</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-row">
+                        <div class="contact-meta">
+                            <span class="contact-label">Email</span>
+                            <a href="mailto:youghraj420@gmail.com" class="contact-link">youghraj420@gmail.com</a>
+                        </div>
+                        <button type="button" class="copy-btn" data-copy="youghraj420@gmail.com" aria-label="Copy email address">
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                            <span>Copy</span>
+                        </button>
+                    </div>
+
+                    <div class="contact-row">
+                        <div class="contact-meta">
+                            <span class="contact-label">Phone</span>
+                            <a href="tel:+919906161739" class="contact-link">+91-9906161739</a>
+                        </div>
+                        <button type="button" class="copy-btn" data-copy="+91-9906161739" aria-label="Copy phone number">
+                            <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>
+                            <span>Copy</span>
+                        </button>
+                    </div>
+
+                    <div class="contact-row">
+                        <div class="contact-meta">
+                            <span class="contact-label">Location</span>
+                            <span class="contact-value">Kishtwar, Jammu &amp; Kashmir</span>
+                        </div>
+                    </div>
+
+                    <div class="contact-row">
+                        <div class="contact-meta">
+                            <span class="contact-label">LinkedIn</span>
+                            <a href="https://www.linkedin.com/in/yough-raj-95946b333" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/yough-raj-95946b333</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-row">
+                        <div class="contact-meta">
+                            <span class="contact-label">GitHub</span>
+                            <a href="https://github.com/youraj1" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/youraj1</a>
                         </div>
                     </div>
                 </div>
-            </div>
-        </section>
-        <section class="fourthsection" id="contact">
-            <h1>Contact Me</h1>
-            <div class="contact-details">
-                <div class="contact-row"><span class="contact-label">Your Name:</span> Yough Raj</div>
-                <div class="contact-row"><span class="contact-label">Email address:</span> youghraj420@gmail.com</div>
-                <div class="contact-row"><span class="contact-label">Phone number:</span> +91 9906161739</div>
-                <div class="contact-row"><span class="contact-label">Location:</span> Chandigarh, India</div>
             </div>
         </section>
     </main>
+
     <footer>
         <div class="footer-content">
-            <div class="footer-title">Yough Raj Portfolio</div>
+            <div class="footer-brand">
+                <span class="footer-title">Yough Raj Portfolio</span>
+            </div>
             <ul class="footer-nav">
-                <li><a href="#">Home</a></li>
-                <li><a href="#internship">Internship</a></li>
+                <li><a href="#home">Home</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact Me</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-            <div class="footer-bottom">&copy; 2025 Yough Raj. All rights reserved.</div>
+            <div class="footer-socials">
+                <a href="https://github.com/youraj1" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/yough-raj-95946b333" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:youghraj420@gmail.com">Email</a>
+            </div>
+            <div class="footer-bottom">&copy; 2026 Yough Raj. All rights reserved.</div>
         </div>
     </footer>
 
-    <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
-    <!-- Setup and start animation! -->
-    <script>
-        var typed = new Typed('#element', {
-            strings: ['Web Developer', 'Graphic Designer', 'Video Editor'],
-            typeSpeed: 50,
-        });
-    </script>
+    <!-- Floating Back-to-Top Button -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg class="icon-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+        </svg>
+    </button>
+
+    <!-- Toast Feedback -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
 </body>
 
 </html>
